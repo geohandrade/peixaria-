@@ -1,0 +1,201 @@
+/* Cores e fontes do cliente */
+:root {
+  --marinho: #0a2a43;
+  --gelo: #d9eef7;
+  --prata: #8fa7b5;
+  --lagosta: #d64933;
+  --cinza: #f5f6f8;
+  --branco: #ffffff;
+  --fonte-titulo: "Playfair Display", Georgia, serif;
+  --fonte-texto: "Lato", Arial, sans-serif;
+}
+
+/* Reset */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--fonte-texto);
+  font-size: 18px;
+  line-height: 1.5;
+  color: var(--marinho);
+  background-color: var(--branco);
+}
+
+h1, h2 { font-family: var(--fonte-titulo); }
+h2 { font-size: 32px; margin-bottom: 16px; }
+img { max-width: 100%; height: auto; }
+ul { list-style: none; }
+a { color: var(--marinho); }
+
+/* Cabeçalho e menu */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  padding: 20px;
+}
+
+h1 a {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 24px;
+  text-transform: uppercase;
+  text-decoration: none;
+}
+
+.menu {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.menu a {
+  display: block;
+  padding: 8px 12px;
+  text-decoration: none;
+  border-radius: 8px;
+  transition: background-color 0.3s;
+}
+
+.menu a:hover { background-color: var(--gelo); }
+
+/* Botões */
+.menu a.botao,
+button {
+  padding: 10px 20px;
+  background-color: var(--marinho);
+  color: var(--branco);
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.menu a.botao:hover,
+button:hover { background-color: #1c4a6e; }
+
+/* Conteúdo */
+main { padding: 0 20px; }
+section { padding: 24px 0; }
+
+#sobre p { font-family: var(--fonte-titulo); font-size: 28px; max-width: 800px; }
+
+/* Cards */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.card {
+  background-color: var(--cinza);
+  border: 1px solid var(--prata);
+  border-radius: 20px;
+  padding-bottom: 24px;
+  overflow: hidden;
+  transition: transform 0.3s;
+  animation: aparecer 1s;
+}
+
+.card:hover { transform: translateY(-6px); }
+.card img { width: 100%; margin-bottom: 16px; }
+
+.card p, .etiqueta { margin: 0 24px 16px; }
+.card p { font-size: 22px; }
+
+.etiqueta {
+  display: inline-block;
+  padding: 4px 16px;
+  background-color: var(--gelo);
+  border-radius: 8px;
+}
+
+/* Tabela e aviso */
+.pescado {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 24px;
+  align-items: start;
+}
+
+table { width: 100%; border-collapse: collapse; }
+caption { text-align: left; padding-bottom: 8px; }
+th, td { padding: 16px; text-align: left; border: 1px solid #ddd; }
+thead th { background-color: #ebebeb; }
+
+/* Aviso: texto marinho sobre azul-gelo (contraste alto) */
+.aviso {
+  background-color: var(--gelo);
+  border: 3px solid var(--lagosta);
+  border-radius: 20px;
+  padding: 24px;
+  font-size: 22px;
+}
+
+.aviso strong {
+  display: inline-block;
+  margin-bottom: 8px;
+  padding: 4px 16px;
+  background-color: var(--marinho);
+  color: var(--branco);
+  border-radius: 8px;
+}
+
+/* Galeria */
+.galeria {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+}
+
+figcaption { padding: 8px 0; font-size: 16px; }
+
+/* Formulário */
+form { max-width: 600px; }
+fieldset { padding: 16px; margin-bottom: 16px; border: 1px solid var(--prata); }
+.campo { margin-bottom: 12px; }
+label { display: block; font-weight: bold; }
+
+input, select, textarea {
+  width: 100%;
+  padding: 8px;
+  font-size: 16px;
+  border: 2px solid var(--prata);
+  border-radius: 6px;
+}
+
+.campo-check { display: flex; gap: 8px; }
+.campo-check label { font-weight: normal; }
+.campo-check input { width: auto; }
+
+/* Rodapé */
+footer {
+  background-color: var(--marinho);
+  color: var(--branco);
+  text-align: center;
+  padding: 20px;
+}
+
+/* Animação */
+@keyframes aparecer {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Celular */
+@media (max-width: 800px) {
+  header, .menu { flex-direction: column; align-items: flex-start; }
+  .cards, .pescado, .galeria { grid-template-columns: 1fr; }
+}
+
+/* Quem prefere menos movimento */
+@media (prefers-reduced-motion: reduce) {
+  * { animation: none !important; transition: none !important; }
+}

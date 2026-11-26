@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Peixaria Alto-Mar | Do nosso barco direto para a sua mesa</title>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+      <h1>
+        <a href="#sobre">
+          <img src="peixe.png" alt="Logotipo da Peixaria Alto-Mar: peixe estilizado" width="48" height="48">
+          <span>Peixaria Alto-Mar</span>
+        </a>
+      </h1>
+      <nav aria-label="Menu principal">
+        <ul class="menu">
+          <li><a href="#sobre">Sobre nós</a></li>
+          <li><a href="#destaques">Destaques</a></li>
+          <li><a href="#pescado">Pescado do dia</a></li>
+          <li><a href="#galeria">Galeria</a></li>
+          <li><a class="botao" href="#contato">Endereço</a></li>
+          <li><a class="botao" href="#formulario">Entre em contato conosco</a></li>
+        </ul>
+      </nav>
+  </header>
+
+  <main>
+    <section id="sobre">
+      <h2>Sobre nós</h2>
+      <p>Vendemos apenas <strong>peixes de alto-mar</strong>, pescados pelos nossos próprios barcos. Também trabalhamos com frutos do mar e garantimos o frescor com <strong>origem conhecida</strong>.</p>
+      <p><em>"Do nosso barco direto para a sua mesa."</em></p>
+    </section>
+
+    <section id="destaques">
+      <h2>Destaques</h2>
+      <div class="cards">
+        <article class="card">
+          <img src="barco.jpg" alt="Barco de pesca da frota própria no mar" width="400" height="300" loading="lazy">
+          <span class="etiqueta">Frota própria</span>
+          <p><strong>Frota própria:</strong> Nossos barcos abastecem a peixaria, sem intermediários, resultando em peixes frescos.</p>
+        </article>
+        <article class="card">
+          <img src="peixe.jpg" alt="Peixe de águas profundas sobre gelo" width="400" height="300" loading="lazy">
+          <span class="etiqueta">Alto-mar</span>
+          <p><strong>Só alto-mar:</strong> Atum, dourado, cherne e outros peixes de águas profundas.</p>
+        </article>
+        <article class="card">
+          <img src="camarao.jpeg" alt="Camarão vermelho sobre gelo" width="400" height="300" loading="lazy">
+          <span class="etiqueta">Frutos do mar</span>
+          <p><strong>Camarões e lagostas:</strong> Frutos do mar selecionados e mantidos sob refrigeração.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="pescado">
+      <h2>Pescado do dia</h2>
+      <div class="pescado">
+        <div class="tabela-wrap">
+          <table>
+            <caption>Preço por quilo do pescado do dia</caption>
+            <thead>
+              <tr>
+                <th scope="col">Produto</th>
+                <th scope="col">Categoria</th>
+                <th scope="col">Preço por kg</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Atum</th><td>Peixe de alto-mar</td><td>R$ 69,90</td></tr>
+              <tr><th scope="row">Dourado</th><td>Peixe de alto-mar</td><td>R$ 54,90</td></tr>
+              <tr><th scope="row">Cherne</th><td>Peixe de alto-mar</td><td>R$ 79,90</td></tr>
+              <tr><th scope="row">Espadarte</th><td>Peixe de alto-mar</td><td>R$ 64,90</td></tr>
+              <tr><th scope="row">Camarão grande</th><td>Camarão</td><td>R$ 89,90</td></tr>
+              <tr><th scope="row">Lagosta</th><td>Lagosta</td><td>R$ 169,90</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <aside class="aviso" role="note">
+          <strong>Atenção</strong>
+          <p>Preços e disponibilidade variam conforme a pesca do dia.</p>
+        </aside>
+      </div>
+    </section>
+
+    <section id="galeria">
+      <h2>Galeria</h2>
+      <div class="galeria">
+        <figure>
+          <img src="barcoceuaberto.jpg" alt="Barco de pesca azul navegando em mar aberto ao amanhecer" width="400" height="300" loading="lazy">
+          <figcaption>Nossa frota saindo para a pesca em alto-mar.</figcaption>
+        </figure>
+        <figure>
+          <img src="peixeprofundo.jpg" alt="Peixe de águas profundas sobre gelo moído" width="400" height="300" loading="lazy">
+          <figcaption>Peixe fresco, conservado no gelo desde o desembarque.</figcaption>
+        </figure>
+        <figure>
+          <img src="camaraogelo.webp" alt="Camarões grandes organizados sobre gelo" width="400" height="300" loading="lazy">
+          <figcaption>Camarões selecionados e mantidos sob refrigeração.</figcaption>
+        </figure>
+        <figure>
+          <img src="lagostagelo.webp" alt="Lagosta vermelha em destaque sobre fundo azul-gelo" width="400" height="300" loading="lazy">
+          <figcaption>Lagostas escolhidas uma a uma.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="contato">
+      <h2>Contato e horário</h2>
+      <ul class="lista-contato">
+        <li><strong>Endereço:</strong> Cais Exemplo, 15 — Cidade Exemplo</li>
+        <li><strong>Telefone:</strong> <a href="tel:+5513900000018">(13) 90000-0018</a></li>
+        <li><strong>E-mail:</strong> <a href="mailto:contato@peixariaaltomar.exemplo">contato@peixariaaltomar.exemplo</a></li>
+        <li><strong>Horário:</strong> terça a domingo, das 7h às 15h</li>
+      </ul>
+    </section>
+
+    <section id="formulario">
+      <h2>Fale conosco</h2>
+      <form action="#" method="post">
+        <fieldset>
+          <legend>Seus dados</legend>
+          <div class="campo">
+            <label for="nome">Nome</label>
+            <input type="text" id="nome" name="nome" required minlength="3" autocomplete="name">
+          </div>
+          <div class="campo">
+            <label for="email">E-mail</label>
+            <input type="email" id="email" name="email" required autocomplete="email">
+          </div>
+          <div class="campo">
+            <label for="telefone">Telefone</label>
+            <input type="tel" id="telefone" name="telefone" required pattern="\(\d{2}\) \d{4,5}-\d{4}" title="Use o formato (13) 90000-0000" placeholder="(13) 90000-0000" autocomplete="tel">
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Sua mensagem</legend>
+          <div class="campo">
+            <label for="assunto">Assunto</label>
+            <select id="assunto" name="assunto" required>
+              <option value="">Selecione...</option>
+              <option value="encomenda">Encomenda de pescado</option>
+              <option value="quantidade">Compra em quantidade</option>
+              <option value="duvidas">Dúvidas</option>
+              <option value="outro">Outro assunto</option>
+            </select>
+          </div>
+          <div class="campo">
+            <label for="mensagem">Mensagem</label>
+            <textarea id="mensagem" name="mensagem" rows="5" required minlength="10"></textarea>
+          </div>
+          <div class="campo campo-check">
+            <input type="checkbox" id="privacidade" name="privacidade" required>
+            <label for="privacidade">Li e aceito a política de privacidade.</label>
+          </div>
+        </fieldset>
+
+        <button type="submit" >Enviar mensagem</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p><strong>Peixaria Alto-Mar</strong> — Cais Exemplo, 15 • (13) 90000-0018</p>
+    <p>Terça a domingo, 7h às 15h</p>
+    <p><small>&copy; 2026 Peixaria Alto-Mar. Site criado para fins de estudo.</small></p>
+  </footer>
+</body>
+</html>
